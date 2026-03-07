@@ -15,12 +15,19 @@
 
   --07: #1a1a1a;
   --08: #11131a;
-  --09: #2a2a2a;
+  --09: #b3b2b2;
 
   --10: #e6c27a;
   --11: #cfa14f;
   --12: #a86b3a;
   --text: #fff;
+}
+
+p {
+  color: var(--09);
+}
+.hero p {
+  color: var(--text);
 }
 
 @font-face {
@@ -34,14 +41,19 @@ body {
   font-family: "poppins";
   color: var(--text);
   background: var(--08);
+  overflow-x: hidden;
 }
+body::-webkit-scrollbar {
+  display: none;
+}
+
 section {
   margin-top: 80px;
 }
 
 /*------------*/
 .hero {
-  position: relative; /* Referência para o absolute da imagem */
+  position: relative;
   display: flex;
   align-items: center;
   min-height: 100vh;
@@ -130,6 +142,7 @@ nav ul li a {
 
 .card {
   text-align: center;
+  background-color: var(--10);
   border: 1px solid white;
   border-radius: 20px;
 }
@@ -258,9 +271,14 @@ nav ul li a {
     width: 100%;
     opacity: 0.5;
   }
-  .colun-02 {
-    text-align: center;
+  .colun-02 p {
+    text-align: justify;
   }
+  .colun-02 span {
+    color: var(--01);
+    text-shadow: 2px 4px 7px var(--01);
+  }
+
   .hero-text h1 {
     text-align: center;
   }
